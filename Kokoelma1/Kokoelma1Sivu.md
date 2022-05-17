@@ -1,3 +1,3 @@
 # Jussin sivu
 
-[[Alikokoelmasivulle dude!|Alikokoelma1Sivu]]
+[[Alikokoelmasivulle dude!|Alikokoelma1]]
