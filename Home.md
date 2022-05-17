@@ -3,5 +3,3 @@
 Paras wiki ikinä
 
 [[Mene alisivulle|Alisivu1]]
-
-# Daily Log, {{page_name}}
