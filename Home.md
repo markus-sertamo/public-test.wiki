@@ -3,3 +3,5 @@
 Paras wiki ikinä
 
 [[Mene alisivulle|Alisivu1]]
+
+[[Kokoelmasivulle dude!|Kokoelma1Sivu]]
