@@ -2,4 +2,4 @@ Jussin sivupalkki
 
 ## Linkit 
 
-[[Google|www.google.com]]
+[[Google|http://www.google.com]]
