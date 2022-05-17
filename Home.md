@@ -2,4 +2,4 @@
 
 Paras wiki ikinä
 
-[[Link Text|nameofwikipage]]
+[[Mene alisivulle|Alisivu1]]
